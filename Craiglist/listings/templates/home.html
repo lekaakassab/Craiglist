@@ -1,0 +1,19 @@
+<h1>All Listings</h1>
+
+<a href="/newlisting/">Add New Listing</a>
+
+<hr>
+
+{% for listing in listings %}
+
+    <h2>{{ listing.title }}</h2>
+
+    <p>{{ listing.description }}</p>
+
+    <p>Price: {{ listing.price }}</p>
+
+    <a href="/listing/{{ listing.id }}/">View Listing</a>
+
+    <hr>
+
+{% endfor %}
